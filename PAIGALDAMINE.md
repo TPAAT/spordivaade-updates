@@ -1,6 +1,6 @@
 # Spordivaate esmane paigaldamine
 
-Juhend Windows 10 ja Windows 11 arvutile, Androidi telefonile ja tahvlile ning Android TV / Google TV seadmele. Näited lähtuvad Windowsi versioonist **1.21** ja Androidi versioonist **0.22**. Allolevad allalaadimislingid viivad alati uusima avaldatud väljalaske failideni.
+Juhend Windows 10 ja Windows 11 arvutile, Androidi telefonile ja tahvlile ning Android TV / Google TV seadmele. Näited lähtuvad Windowsi versioonist **1.22** ja Androidi versioonist **0.23**. Allolevad allalaadimislingid viivad alati uusima avaldatud väljalaske failideni.
 
 ## Sisukord
 
@@ -214,7 +214,7 @@ Video juhtnupud asuvad ülaservas. Pausi ajal muutuvad juhtnupud nähtavaks. And
 
 ### Nuppude paigutus ja Delfi allikad
 
-Alates Windowsi **1.21** ja Androidi **0.22** versioonist paikneb **↻ Värskenda** kohe **Spordiala / Saade** filtri kõrval. **Uuendused** ja **Delfi konto** on päises; Androidis on seal ka **Seaded**. Kitsas telefoni püstvaates on rakenduse nimi esimesel real ning päise nupud teisel real.
+Alates Windowsi **1.22** ja Androidi **0.23** versioonist paikneb **↻ Värskenda** kohe **Spordiala / Saade** filtri kõrval. **Uuendused** ja **Delfi konto** on päises; Androidis on seal ka **Seaded**. Kitsas telefoni püstvaates on rakenduse nimi esimesel real ning päise nupud teisel real.
 
 Tavalise Delfi loendi jaoks skannitakse nelja allikat: [ülekannete kava](https://tv.delfi.ee/leht/ulekanded-kava/), [ülekanded](https://tv.delfi.ee/kategooria/67369880/ulekanded), [saated](https://tv.delfi.ee/kategooria/66960882/saated) ja [Delfi Sport](https://sport.delfi.ee/). Uudiste kategooriat `75507921` enam ei skannita. Podcastidel on allpool kirjeldatud eraldi allikad. Olemasolev kava ja Saadete / Delfi Spordi vahemälu säilivad uuendamisel.
 
@@ -223,14 +223,14 @@ Tavalise Delfi loendi jaoks skannitakse nelja allikat: [ülekannete kava](https:
 See jaotis on nii Windowsis kui ka Android TV-s, telefonis ja tahvlis. Varasem **Videod ja saated** vahekaart kannab nüüd nime **Podcast**.
 
 1. Ava **Podcast**. Rakendus laeb episoodide loendi alles selle jaotise avamisel, et TV avalehe laadimine ei pikeneks.
-2. Filtrist **Saade** vali **Kõik**, **Mehed ei nuta**, **Pihtas põhjas**, **Pall ei valeta** või **Kuues mees**.
+2. Filtrist **Saade** vali **Kõik**, **Mehed ei nuta**, **Pihtas põhjas**, **Pall ei valeta**, **Kuues mees**, **Unibet Stuudio Jalkasaade**, **Unibet Stuudio Kossusaade** või **Unibet Stuudio 1–1**.
 3. Kaardil näed sarja nime, allikat, episoodi pealkirja ja ilmumiskuupäeva. **Ilmunud** tähistab episoodi avaldamise kuupäeva.
-4. Vali episoodi kaart. Delfi TV ja Delfi Tasku episood avatakse rakenduse pleieris. **Kuues mees** avaneb Spordivaate enda videovaates YouTube'i ametlikus pleieris. Eraldi YouTube'i rakendust või brauserit pole vaja avada. Vaates on **Tagasi**, **−10 s**, **Esita / Paus**, **+10 s** ja **Täisekraan**. Video käivitub võimalusel automaatselt heliga; kui automaatne käivitumine on piiratud, vajuta **Esita**.
+4. Vali episoodi kaart. Delfi TV ja Delfi Tasku episood avatakse rakenduse pleieris. **Kuues mees** ja Unibet Stuudio episoodid avanevad Spordivaate enda videovaates YouTube'i ametlikus pleieris. Eraldi YouTube'i rakendust või brauserit pole vaja avada. Vaates on **Tagasi**, **−10 s**, **Esita / Paus**, **+10 s** ja **Täisekraan**. Video käivitub võimalusel automaatselt heliga; kui automaatne käivitumine on piiratud, vajuta **Esita**.
 5. Uute episoodide otsimiseks vali selles jaotises **Värskenda / ↻**. Kui mõni allikas ajutiselt ei vasta, jäävad varem salvestatud episoodid alles.
 
 „Kuues mees” jaoks on kaks veebiallikat ja rakendusega kaasas 10 kontrollitud episoodi varuloend. Lingid on seetõttu nähtavad ka esmasel avamisel, kui episoodivoog ajutiselt ei vasta. Video vaatamiseks on internetti endiselt vaja. Võrguvea teates nimetatakse tõrkuv allikas; vali **↻ Värskenda**, et proovida uusi episoode uuesti otsida.
 
-Android **0.22** avab YouTube'i video automaatselt **rõhtvaates ja täisekraanil**, peites Spordivaate nupurea ning Androidi süsteemiribad. Puldi või seadme **Tagasi** toob esmalt tagasi Spordivaate nupud; järgmine **Tagasi** väljub videost. Nupp **Täisekraan** peidab rakenduse nupud uuesti. Windowsi **1.21** YouTube'i vaates peidab **Täisekraan** samuti Spordivaate nupurea; **F11 / Esc** taastab tavalise vaate. YouTube'i enda juhtnupud jäävad kasutatavaks. Kui automaatne käivitumine on piiratud ja Spordivaate nupud on peidetud, vali YouTube'i pleieri keskel **Esita**.
+Android **0.23** avab YouTube'i video automaatselt **rõhtvaates ja täisekraanil**, peites Spordivaate nupurea ning Androidi süsteemiribad. Puldi või seadme **Tagasi** toob esmalt tagasi Spordivaate nupud; järgmine **Tagasi** väljub videost. Nupp **Täisekraan** peidab rakenduse nupud uuesti. Windowsi **1.22** YouTube'i vaates peidab **Täisekraan** samuti Spordivaate nupurea; **F11 / Esc** taastab tavalise vaate. YouTube'i enda juhtnupud jäävad kasutatavaks. Kui automaatne käivitumine on piiratud ja Spordivaate nupud on peidetud, vali YouTube'i pleieri keskel **Esita**.
 
 YouTube'i enda juhtnupud, reklaamid ja vaatamispiirangud säilivad. Kui video omanik sisseehitatud esitamist ei luba, näidatakse pleieris vastavat teadet. Delfi taasesituse erinupud (kaadrisamm, tagurpidi aegluup ja A–B kordus) YouTube'i videovaates ei rakendu. **Tagasi** viib samasse Podcasti loendisse.
 
@@ -238,14 +238,24 @@ Allikad: [Mehed ei nuta – Delfi TV](https://tv.delfi.ee/kategooria/79264738/me
 
 Loend koondab nendelt allikalehtedelt kättesaadavad episoodid ega pruugi sisaldada kogu ajaloolist arhiivi. YouTube'i kanalilt lisatakse ainult **Kuues mees**; kanali teisi saateid ja reklaame loendisse ei lisata. Kava otseülekanded jäävad eraldi **Kava** jaotisse.
 
+### Unibet Stuudio: kolm eraldi saadet
+
+Vali **Podcast → Saade** ja sealt **Unibet Stuudio Jalkasaade**, **Unibet Stuudio Kossusaade** või **Unibet Stuudio 1–1**. Jalgpalli- ja korvpallisaated on erinevad sarjad ning nende episoodid kuvatakse eraldi. „1–1” on intervjuusari.
+
+Rakendus otsib uusi osi [Unibet Eesti Live-lehelt](https://www.youtube.com/@UnibetEesti/streams), [Videos-lehelt](https://www.youtube.com/@UnibetEesti/videos) ja kanali avalikust episoodivoost. „1–1” osad on Videos-lehel. Vajuta **↻ Värskenda**, et leitud uusi episoode lisada. Igal videol on üks link ning loend on järjestatud uuemast vanemani.
+
+Kaasas on 68 selle väljalaske ettevalmistamisel kontrollitud Unibeti episoodi: **41 jalkasaadet**, **18 kossusaadet** ja **9 intervjuud**, koos avaldamiskuupäevadega. Nii on lingid nähtavad ka esmakordsel avamisel, kui YouTube'i loendi laadimine ajutiselt ei õnnestu. Video vaatamiseks on internetti vaja. Värskendamine säilitab varem salvestatud episoodid; tulevased leitavad osad lisanduvad samasse sarja.
+
+Videod avanevad rakenduse sees YouTube'i ametlikus pleieris, sama täisekraani käitumisega nagu „Kuues mees”. YouTube'i enda juhtnupud, reklaamid ja sisupiirangud säilivad.
+
 <a id="uuendamine"></a>
 ## 6. Järgmiste versioonide paigaldamine
 
-Windowsi versioon **1.21** ja Androidi versioon **0.22** kontrollivad GitHubist uuendusi käivitamisel ja avatud loendivaates ligikaudu kord tunnis, kui automaatne kontroll on sisse lülitatud. Uuema versiooni leidmisel ilmub aken **Paigalda / Hiljem**. Video vaatamist see aken ei katkesta.
+Windowsi versioon **1.22** ja Androidi versioon **0.23** kontrollivad GitHubist uuendusi käivitamisel ja avatud loendivaates ligikaudu kord tunnis, kui automaatne kontroll on sisse lülitatud. Uuema versiooni leidmisel ilmub aken **Paigalda / Hiljem**. Video vaatamist see aken ei katkesta.
 
 **Paigalda** alustab allalaadimist ja uuendamist. **Hiljem** lükkab sama versiooni automaatse meeldetuletuse vähemalt ööpäevaks edasi; sama käivituse ajal automaatset küsimust uuesti ette ei tooda. Uuem väljalase võib tuua uue teate. **Uuendused** alt saad kontrolli ja paigaldamise igal ajal käsitsi käivitada. Android küsib lisaks süsteemset paigalduskinnitust.
 
-Kui kasutad varasemat versiooni ja hüpikakent ei ilmu, ava uue versiooni saamiseks **Uuendused → Kontrolli uuesti** ning käivita paigaldamine sellest vaatest. Siin kirjeldatud uus Androidi küsimus rakendub pärast versiooni **0.22** paigaldamist.
+Kui kasutad varasemat versiooni ja hüpikakent ei ilmu, ava uue versiooni saamiseks **Uuendused → Kontrolli uuesti** ning käivita paigaldamine sellest vaatest. Siin kirjeldatud uus Androidi küsimus rakendub pärast versiooni **0.23** paigaldamist.
 
 ### Windows
 
@@ -256,7 +266,7 @@ Kui kasutad varasemat versiooni ja hüpikakent ei ilmu, ava uue versiooni saamis
 
 Konto ja seaded säilivad. Kui kaustas puudub kirjutamisõigus, kasuta oma kasutaja kausta paigutatud tervet rakenduse paketti. Käsitsi uuendamiseks sulge vana rakendus ja paki uue ZIP-i **kogu sisu** olemasolevasse rakenduse kausta, kinnitades samanimeliste failide asendamise.
 
-Androidi **0.22** telefonis, tahvlis ja TV-s ilmub sama **Paigalda / Hiljem** küsimus ka siis, kui avad **Uuendused** ja valid **Kontrolli uuesti** ning leitakse uuem versioon. Käsitsi kontroll võib uuendust uuesti pakkuda ka pärast varasemat **Hiljem** valikut. Juba paigaldatud või vanemat versiooni ei pakuta. Automaatne teade ei ilmu video vaatamise ega sisselogimise ajal.
+Androidi **0.23** telefonis, tahvlis ja TV-s ilmub sama **Paigalda / Hiljem** küsimus ka siis, kui avad **Uuendused** ja valid **Kontrolli uuesti** ning leitakse uuem versioon. Käsitsi kontroll võib uuendust uuesti pakkuda ka pärast varasemat **Hiljem** valikut. Juba paigaldatud või vanemat versiooni ei pakuta. Automaatne teade ei ilmu video vaatamise ega sisselogimise ajal.
 
 ### Android TV, telefon ja tahvel
 
