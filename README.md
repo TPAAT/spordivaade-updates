@@ -34,6 +34,6 @@ Windows **1.19** ja Android **0.20** kontrollivad GitHubist uuendusi käivitamis
 
 ## Podcast
 
-Vahekaart **Podcast** asendab varasema **Videod ja saated** jaotise. Filtriga **Saade** saab valida **Mehed ei nuta**, **Pihtas põhjas**, **Pall ei valeta** ja **Kuues mees**. Episoodidel on pealkiri ning ilmumiskuupäev. Delfi episoodid avanevad rakenduse pleieris, **Kuues mees** YouTube'i rakenduses või brauseris. Loendi laadimine algab alles Podcasti jaotise avamisel. [Kasutamine ja allikad](PAIGALDAMINE.md#esimene-kasutus).
+Vahekaart **Podcast** asendab varasema **Videod ja saated** jaotise. Filtriga **Saade** saab valida **Mehed ei nuta**, **Pihtas põhjas**, **Pall ei valeta** ja **Kuues mees**. Episoodidel on pealkiri ning ilmumiskuupäev. Delfi episoodid avanevad rakenduse pleieris. Alates Windowsi **1.20** ja Androidi **0.21** versioonist avaneb ka **Kuues mees** Spordivaate sees YouTube'i ametlikus pleieris. YouTube'i rakendust pole vaja eraldi avada. Kaasas olev varuloend säilitab lingid ka siis, kui episoodivoog ei vasta. Loendi laadimine algab alles Podcasti jaotise avamisel. [Kasutamine ja allikad](PAIGALDAMINE.md#esimene-kasutus).
 
 Spordivaade on mitteametlik rakendus. Sisselogimine ja vaatamisõiguse kontroll toimuvad Delfi teenuses. Rakendus ei sisalda Delfi tellimust ega anna täiendavat vaatamisõigust. See hoidla sisaldab paigaldusfaile, uuendusinfot ja juhendeid.
