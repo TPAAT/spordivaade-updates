@@ -1,6 +1,6 @@
 # Spordivaade
 
-Spordivaade koondab Delfi TV spordiülekannete kava ja videolingid Windowsi, Android TV, telefoni ning tahvli rakendusse. Tasulise sisu vaatamiseks kasuta oma Delfi kontot ja vastavat tellimust.
+Spordivaade koondab Delfi TV spordiülekannete kava, järelvaatamise ja valitud podcastide videolingid Windowsi, Android TV, telefoni ning tahvli rakendusse. Tasulise sisu vaatamiseks kasuta oma Delfi kontot ja vastavat tellimust.
 
 ## Esmane paigaldamine
 
@@ -30,6 +30,10 @@ GitHubi **Source code (zip)** ja **Source code (tar.gz)** ei ole paigaldusfailid
 
 ## Uuendused ja konto
 
-Rakendus kontrollib GitHubist uuendusi automaatselt. Vaates **Uuendused** saad kontrolli käsitsi korrata ja pakutava uuenduse paigaldada. Android küsib enne paigaldamist kinnitust. Olemasolevat rakendust uuendades säilivad konto ja seaded; vana rakendust pole vaja eemaldada.
+Windows **1.19** ja Android **0.20** kontrollivad GitHubist uuendusi käivitamisel ning avatud loendivaates ligikaudu kord tunnis. Uue versiooni korral ilmub **Paigalda / Hiljem** aken. Vaates **Uuendused** saad kontrolli käsitsi korrata. Android küsib enne paigaldamist ka süsteemset kinnitust. Olemasolevat rakendust uuendades säilivad konto ja seaded; vana rakendust pole vaja eemaldada.
+
+## Podcast
+
+Vahekaart **Podcast** asendab varasema **Videod ja saated** jaotise. Filtriga **Saade** saab valida **Mehed ei nuta**, **Pihtas põhjas**, **Pall ei valeta** ja **Kuues mees**. Episoodidel on pealkiri ning ilmumiskuupäev. Delfi episoodid avanevad rakenduse pleieris, **Kuues mees** YouTube'i rakenduses või brauseris. Loendi laadimine algab alles Podcasti jaotise avamisel. [Kasutamine ja allikad](PAIGALDAMINE.md#esimene-kasutus).
 
 Spordivaade on mitteametlik rakendus. Sisselogimine ja vaatamisõiguse kontroll toimuvad Delfi teenuses. Rakendus ei sisalda Delfi tellimust ega anna täiendavat vaatamisõigust. See hoidla sisaldab paigaldusfaile, uuendusinfot ja juhendeid.
