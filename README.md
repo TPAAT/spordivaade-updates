@@ -30,10 +30,14 @@ GitHubi **Source code (zip)** ja **Source code (tar.gz)** ei ole paigaldusfailid
 
 ## Uuendused ja konto
 
-Windows **1.19** ja Android **0.20** kontrollivad GitHubist uuendusi käivitamisel ning avatud loendivaates ligikaudu kord tunnis. Uue versiooni korral ilmub **Paigalda / Hiljem** aken. Vaates **Uuendused** saad kontrolli käsitsi korrata. Android küsib enne paigaldamist ka süsteemset kinnitust. Olemasolevat rakendust uuendades säilivad konto ja seaded; vana rakendust pole vaja eemaldada.
+Windows **1.21** ja Android **0.22** kontrollivad GitHubist uuendusi käivitamisel ning avatud loendivaates ligikaudu kord tunnis, kui automaatne kontroll on sisse lülitatud. Uuema versiooni korral ilmub **Paigalda / Hiljem** aken. Vaates **Uuendused** saad kontrolli käsitsi korrata; Androidis ilmub uuema versiooni leidmisel küsimus ka käsitsi kontrolli järel. Android küsib enne paigaldamist ka süsteemset kinnitust. Olemasolevat rakendust uuendades säilivad konto ja seaded; vana rakendust pole vaja eemaldada.
 
 ## Podcast
 
-Vahekaart **Podcast** asendab varasema **Videod ja saated** jaotise. Filtriga **Saade** saab valida **Mehed ei nuta**, **Pihtas põhjas**, **Pall ei valeta** ja **Kuues mees**. Episoodidel on pealkiri ning ilmumiskuupäev. Delfi episoodid avanevad rakenduse pleieris. Alates Windowsi **1.20** ja Androidi **0.21** versioonist avaneb ka **Kuues mees** Spordivaate sees YouTube'i ametlikus pleieris. YouTube'i rakendust pole vaja eraldi avada. Kaasas olev varuloend säilitab lingid ka siis, kui episoodivoog ei vasta. Loendi laadimine algab alles Podcasti jaotise avamisel. [Kasutamine ja allikad](PAIGALDAMINE.md#esimene-kasutus).
+Vahekaart **Podcast** asendab varasema **Videod ja saated** jaotise. Filtriga **Saade** saab valida **Mehed ei nuta**, **Pihtas põhjas**, **Pall ei valeta** ja **Kuues mees**. Episoodidel on pealkiri ning ilmumiskuupäev. Delfi episoodid avanevad rakenduse pleieris. **Kuues mees** avaneb Spordivaate sees YouTube'i ametlikus pleieris. YouTube'i rakendust pole vaja eraldi avada. Kaasas olev varuloend säilitab lingid ka siis, kui episoodivoog ei vasta. Loendi laadimine algab alles Podcasti jaotise avamisel. [Kasutamine ja allikad](PAIGALDAMINE.md#esimene-kasutus).
 
 Spordivaade on mitteametlik rakendus. Sisselogimine ja vaatamisõiguse kontroll toimuvad Delfi teenuses. Rakendus ei sisalda Delfi tellimust ega anna täiendavat vaatamisõigust. See hoidla sisaldab paigaldusfaile, uuendusinfot ja juhendeid.
+
+## Windows 1.21 ja Android 0.22
+
+**Värskenda** on kõigis versioonides filtri kõrval. Androidi uuenduste küsimus ilmub ka käsitsi kontrolli järel. Androidi YouTube'i video avaneb automaatselt rõhtvaates ja täisekraanil, Spordivaate nuppudeta. Delfi loendist eemaldati uudiste allikas; skannitakse nelja asjakohast lehte. [Kasutusjuhend](PAIGALDAMINE.md#esimene-kasutus).
