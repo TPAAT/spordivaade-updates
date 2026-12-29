@@ -1,6 +1,6 @@
 # Spordivaate esmane paigaldamine
 
-Juhend Windows 10 ja Windows 11 arvutile, Androidi telefonile ja tahvlile ning Android TV / Google TV seadmele. Näited lähtuvad Windowsi versioonist **1.18.1** ja Androidi versioonist **0.19**. Allolevad allalaadimislingid viivad alati uusima avaldatud väljalaske failideni.
+Juhend Windows 10 ja Windows 11 arvutile, Androidi telefonile ja tahvlile ning Android TV / Google TV seadmele. Näited lähtuvad Windowsi versioonist **1.19** ja Androidi versioonist **0.20**. Allolevad allalaadimislingid viivad alati uusima avaldatud väljalaske failideni.
 
 ## Sisukord
 
@@ -203,7 +203,7 @@ Kui TV-s mõni Delfi vormi nupp puldiga ei aktiveeru ja konto vaates on **Hiir**
 
 ### Vali ülekanne
 
-- **Kava** näitab ülekandeid kuupäevade kaupa; **Järelvaatamine** lõppenud ülekandeid; **Videod ja saated** muud videosisu.
+- **Kava** näitab ülekandeid kuupäevade kaupa; **Järelvaatamine** lõppenud ülekandeid; **Podcast** nelja valitud podcasti episoode.
 - Filtriga **Spordiala** saad loendit kitsendada.
 - Kaardil on spordiala, liiga, mängu või saate nimi, aeg, olek ja lingiinfo. Puuduva info kohal näidatakse näiteks **Liiga teadmata**.
 - Video avamiseks klõpsa või puuduta kogu kaarti; TV-s vali kaart ja vajuta **OK**.
@@ -212,10 +212,28 @@ Kui TV-s mõni Delfi vormi nupp puldiga ei aktiveeru ja konto vaates on **Hiir**
 
 Video juhtnupud asuvad ülaservas. Pausi ajal muutuvad juhtnupud nähtavaks. Android TV-s saab puldi paremat või vasakut noolt all hoides kiiresti edasi või tagasi kerida, kui ülekanne kerimist võimaldab. Otseülekande algusest vaatamine sõltub Delfi konkreetse ülekande võimalustest ja vaatamisõigusest.
 
+### Podcast
+
+See jaotis on nii Windowsis kui ka Android TV-s, telefonis ja tahvlis. Varasem **Videod ja saated** vahekaart kannab nüüd nime **Podcast**.
+
+1. Ava **Podcast**. Rakendus laeb episoodide loendi alles selle jaotise avamisel, et TV avalehe laadimine ei pikeneks.
+2. Filtrist **Saade** vali **Kõik**, **Mehed ei nuta**, **Pihtas põhjas**, **Pall ei valeta** või **Kuues mees**.
+3. Kaardil näed sarja nime, allikat, episoodi pealkirja ja ilmumiskuupäeva. **Ilmunud** tähistab episoodi avaldamise kuupäeva.
+4. Vali episoodi kaart. Delfi TV ja Delfi Tasku episood avatakse rakenduse pleieris. **Kuues mees** avaneb ametlikus YouTube'i rakenduses või seadme brauseris; selle taasesitust juhitakse YouTube'is. TV-s peab YouTube või sobiv brauser olema paigaldatud.
+5. Uute episoodide otsimiseks vali selles jaotises **Värskenda / ↻**. Kui mõni allikas ajutiselt ei vasta, jäävad varem salvestatud episoodid alles.
+
+Allikad: [Mehed ei nuta – Delfi TV](https://tv.delfi.ee/kategooria/79264738/mehed-ei-nuta), [Pihtas põhjas – Delfi TV](https://tv.delfi.ee/kategooria/92533391/pihtas-pohjas), [Pall ei valeta – Delfi Tasku](https://tasku.delfi.ee/podcast/e6b5f510-1866-430b-a945-5b4d785728c7), [Kuues mees – Epicbet Eesti YouTube'i esitusloend](https://www.youtube.com/playlist?list=PLPK4W30z_L1c).
+
+Loend koondab nendelt allikalehtedelt kättesaadavad episoodid ega pruugi sisaldada kogu ajaloolist arhiivi. YouTube'i kanalilt lisatakse ainult **Kuues mees**; kanali teisi saateid ja reklaame loendisse ei lisata. Kava otseülekanded jäävad eraldi **Kava** jaotisse.
+
 <a id="uuendamine"></a>
 ## 6. Järgmiste versioonide paigaldamine
 
-Pärast esmast paigaldamist kontrollib rakendus GitHubist uuendusi automaatselt, kui automaatne kontroll on sisse lülitatud. Kontroll tehakse käivitamisel vastavalt kontrollide vahelisele ajapiirile, üldjuhul kuni kord kuue tunni jooksul. **Uuendused** alt saad kontrolli käsitsi korrata. Uue versiooni paigaldamise käivitad ise; Android küsib lisaks süsteemset paigalduskinnitust.
+Alates Windowsi versioonist **1.19** ja Androidi versioonist **0.20** kontrollib rakendus GitHubist uuendusi käivitamisel ja avatud loendivaates ligikaudu kord tunnis, kui automaatne kontroll on sisse lülitatud. Uue versiooni leidmisel ilmub aken **Paigalda / Hiljem**. Video vaatamist see aken ei katkesta.
+
+**Paigalda** alustab allalaadimist ja uuendamist. **Hiljem** lükkab sama versiooni meeldetuletuse vähemalt ööpäevaks edasi; sama käivituse ajal seda uuesti ette ei tooda. Uuem väljalase võib tuua uue teate. **Uuendused** alt saad kontrolli ja paigaldamise igal ajal käsitsi käivitada. Android küsib lisaks süsteemset paigalduskinnitust.
+
+Kui kasutad veel Androidi **0.19** või Windowsi **1.18.1** või vanemat versiooni, ava uue versiooni saamiseks üks kord **Uuendused**. Uus hüpikaken hakkab tööle pärast uuenduse paigaldamist.
 
 ### Windows
 
