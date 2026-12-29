@@ -1,6 +1,6 @@
 # Spordivaate esmane paigaldamine
 
-Juhend Windows 10 ja Windows 11 arvutile, Androidi telefonile ja tahvlile ning Android TV / Google TV seadmele. Näited lähtuvad Windowsi versioonist **1.20** ja Androidi versioonist **0.21**. Allolevad allalaadimislingid viivad alati uusima avaldatud väljalaske failideni.
+Juhend Windows 10 ja Windows 11 arvutile, Androidi telefonile ja tahvlile ning Android TV / Google TV seadmele. Näited lähtuvad Windowsi versioonist **1.21** ja Androidi versioonist **0.22**. Allolevad allalaadimislingid viivad alati uusima avaldatud väljalaske failideni.
 
 ## Sisukord
 
@@ -192,7 +192,7 @@ Kui Downloader ei ole TV Play poes saadaval, saad kasutada rakendust [Send files
 ### Logi Delfisse sisse
 
 1. Ava Spordivaade ja lase videote loendil laadida.
-2. Windowsis ja Android TV-s vali **Delfi konto**; telefonis või tahvlis **Konto**. Androidis pääseb samasse kohta ka **Seaded → Delfi konto / sisselogimine** kaudu.
+2. Vali ülaservast **Delfi konto** (vanemas telefoni või tahvli versioonis **Konto**). Androidis pääseb samasse kohta ka **Seaded → Delfi konto / sisselogimine** kaudu.
 3. Avaneb Delfi sisselogimisvaade. Kui Delfi küsib esmalt küpsiste eelistusi, tee valik ja jätka sisselogimist.
 4. Sisesta Delfi vormile enda e-posti aadress või kasutajanimi ja parool. Delfi võib küsida e-posti ja parooli eraldi sammudes. TV-s vali väli puldi OK-nupuga ning sisesta tekst ekraaniklaviatuuriga.
 5. Lõpeta Delfi küsitud kinnitused. Pärast õnnestunud sisselogimist vali rakenduses **Tagasi** või **Tagasi loendisse**.
@@ -208,9 +208,15 @@ Kui TV-s mõni Delfi vormi nupp puldiga ei aktiveeru ja konto vaates on **Hiir**
 - Kaardil on spordiala, liiga, mängu või saate nimi, aeg, olek ja lingiinfo. Puuduva info kohal näidatakse näiteks **Liiga teadmata**.
 - Video avamiseks klõpsa või puuduta kogu kaarti; TV-s vali kaart ja vajuta **OK**.
 - **Link pole veel avaldatud** tähendab, et kirjel pole praegu avatavat videolinki. See ei tähenda, et rakendus on valesti paigaldatud.
-- Loendi uuesti laadimiseks vali **Värskenda** või Androidi uuemas vaates **↻**-nupp. See värskendab Delfi sisu; rakenduse versiooni uuendatakse eraldi **Uuendused** alt.
+- Loendi uuesti laadimiseks vali **Spordiala / Saade** filtri kõrval **↻ Värskenda**. See värskendab Delfi sisu; rakenduse versiooni uuendatakse eraldi **Uuendused** alt.
 
 Video juhtnupud asuvad ülaservas. Pausi ajal muutuvad juhtnupud nähtavaks. Android TV-s saab puldi paremat või vasakut noolt all hoides kiiresti edasi või tagasi kerida, kui ülekanne kerimist võimaldab. Otseülekande algusest vaatamine sõltub Delfi konkreetse ülekande võimalustest ja vaatamisõigusest.
+
+### Nuppude paigutus ja Delfi allikad
+
+Alates Windowsi **1.21** ja Androidi **0.22** versioonist paikneb **↻ Värskenda** kohe **Spordiala / Saade** filtri kõrval. **Uuendused** ja **Delfi konto** on päises; Androidis on seal ka **Seaded**. Kitsas telefoni püstvaates on rakenduse nimi esimesel real ning päise nupud teisel real.
+
+Tavalise Delfi loendi jaoks skannitakse nelja allikat: [ülekannete kava](https://tv.delfi.ee/leht/ulekanded-kava/), [ülekanded](https://tv.delfi.ee/kategooria/67369880/ulekanded), [saated](https://tv.delfi.ee/kategooria/66960882/saated) ja [Delfi Sport](https://sport.delfi.ee/). Uudiste kategooriat `75507921` enam ei skannita. Podcastidel on allpool kirjeldatud eraldi allikad. Olemasolev kava ja Saadete / Delfi Spordi vahemälu säilivad uuendamisel.
 
 ### Podcast
 
@@ -222,7 +228,9 @@ See jaotis on nii Windowsis kui ka Android TV-s, telefonis ja tahvlis. Varasem *
 4. Vali episoodi kaart. Delfi TV ja Delfi Tasku episood avatakse rakenduse pleieris. **Kuues mees** avaneb Spordivaate enda videovaates YouTube'i ametlikus pleieris. Eraldi YouTube'i rakendust või brauserit pole vaja avada. Vaates on **Tagasi**, **−10 s**, **Esita / Paus**, **+10 s** ja **Täisekraan**. Video käivitub võimalusel automaatselt heliga; kui automaatne käivitumine on piiratud, vajuta **Esita**.
 5. Uute episoodide otsimiseks vali selles jaotises **Värskenda / ↻**. Kui mõni allikas ajutiselt ei vasta, jäävad varem salvestatud episoodid alles.
 
-Alates Windowsi **1.20** ja Androidi **0.21** versioonist on „Kuues mees” jaoks kaks veebiallikat ja rakendusega kaasas 10 kontrollitud episoodi varuloend. Lingid on seetõttu nähtavad ka esmasel avamisel, kui episoodivoog ajutiselt ei vasta. Video vaatamiseks on internetti endiselt vaja. Võrguvea teates nimetatakse tõrkuv allikas; vali **Värskenda / ↻**, et proovida uusi episoode uuesti otsida.
+„Kuues mees” jaoks on kaks veebiallikat ja rakendusega kaasas 10 kontrollitud episoodi varuloend. Lingid on seetõttu nähtavad ka esmasel avamisel, kui episoodivoog ajutiselt ei vasta. Video vaatamiseks on internetti endiselt vaja. Võrguvea teates nimetatakse tõrkuv allikas; vali **↻ Värskenda**, et proovida uusi episoode uuesti otsida.
+
+Android **0.22** avab YouTube'i video automaatselt **rõhtvaates ja täisekraanil**, peites Spordivaate nupurea ning Androidi süsteemiribad. Puldi või seadme **Tagasi** toob esmalt tagasi Spordivaate nupud; järgmine **Tagasi** väljub videost. Nupp **Täisekraan** peidab rakenduse nupud uuesti. Windowsi **1.21** YouTube'i vaates peidab **Täisekraan** samuti Spordivaate nupurea; **F11 / Esc** taastab tavalise vaate. YouTube'i enda juhtnupud jäävad kasutatavaks. Kui automaatne käivitumine on piiratud ja Spordivaate nupud on peidetud, vali YouTube'i pleieri keskel **Esita**.
 
 YouTube'i enda juhtnupud, reklaamid ja vaatamispiirangud säilivad. Kui video omanik sisseehitatud esitamist ei luba, näidatakse pleieris vastavat teadet. Delfi taasesituse erinupud (kaadrisamm, tagurpidi aegluup ja A–B kordus) YouTube'i videovaates ei rakendu. **Tagasi** viib samasse Podcasti loendisse.
 
@@ -233,11 +241,11 @@ Loend koondab nendelt allikalehtedelt kättesaadavad episoodid ega pruugi sisald
 <a id="uuendamine"></a>
 ## 6. Järgmiste versioonide paigaldamine
 
-Alates Windowsi versioonist **1.19** ja Androidi versioonist **0.20** kontrollib rakendus GitHubist uuendusi käivitamisel ja avatud loendivaates ligikaudu kord tunnis, kui automaatne kontroll on sisse lülitatud. Uue versiooni leidmisel ilmub aken **Paigalda / Hiljem**. Video vaatamist see aken ei katkesta.
+Windowsi versioon **1.21** ja Androidi versioon **0.22** kontrollivad GitHubist uuendusi käivitamisel ja avatud loendivaates ligikaudu kord tunnis, kui automaatne kontroll on sisse lülitatud. Uuema versiooni leidmisel ilmub aken **Paigalda / Hiljem**. Video vaatamist see aken ei katkesta.
 
-**Paigalda** alustab allalaadimist ja uuendamist. **Hiljem** lükkab sama versiooni meeldetuletuse vähemalt ööpäevaks edasi; sama käivituse ajal seda uuesti ette ei tooda. Uuem väljalase võib tuua uue teate. **Uuendused** alt saad kontrolli ja paigaldamise igal ajal käsitsi käivitada. Android küsib lisaks süsteemset paigalduskinnitust.
+**Paigalda** alustab allalaadimist ja uuendamist. **Hiljem** lükkab sama versiooni automaatse meeldetuletuse vähemalt ööpäevaks edasi; sama käivituse ajal automaatset küsimust uuesti ette ei tooda. Uuem väljalase võib tuua uue teate. **Uuendused** alt saad kontrolli ja paigaldamise igal ajal käsitsi käivitada. Android küsib lisaks süsteemset paigalduskinnitust.
 
-Kui kasutad veel Androidi **0.19** või Windowsi **1.18.1** või vanemat versiooni, ava uue versiooni saamiseks üks kord **Uuendused**. Uus hüpikaken hakkab tööle pärast uuenduse paigaldamist.
+Kui kasutad varasemat versiooni ja hüpikakent ei ilmu, ava uue versiooni saamiseks **Uuendused → Kontrolli uuesti** ning käivita paigaldamine sellest vaatest. Siin kirjeldatud uus Androidi küsimus rakendub pärast versiooni **0.22** paigaldamist.
 
 ### Windows
 
@@ -248,10 +256,12 @@ Kui kasutad veel Androidi **0.19** või Windowsi **1.18.1** või vanemat versioo
 
 Konto ja seaded säilivad. Kui kaustas puudub kirjutamisõigus, kasuta oma kasutaja kausta paigutatud tervet rakenduse paketti. Käsitsi uuendamiseks sulge vana rakendus ja paki uue ZIP-i **kogu sisu** olemasolevasse rakenduse kausta, kinnitades samanimeliste failide asendamise.
 
+Androidi **0.22** telefonis, tahvlis ja TV-s ilmub sama **Paigalda / Hiljem** küsimus ka siis, kui avad **Uuendused** ja valid **Kontrolli uuesti** ning leitakse uuem versioon. Käsitsi kontroll võib uuendust uuesti pakkuda ka pärast varasemat **Hiljem** valikut. Juba paigaldatud või vanemat versiooni ei pakuta. Automaatne teade ei ilmu video vaatamise ega sisselogimise ajal.
+
 ### Android TV, telefon ja tahvel
 
 1. Ava avalehel **Uuendused** või **Seaded → Tarkvara uuendused**. Kui nupp näitab **Uuenda**, on uus versioon leitud.
-2. Vali vajadusel **Kontrolli uuesti**, seejärel **Laadi alla ja uuenda**.
+2. Vali vajadusel **Kontrolli uuesti**. Uuema versiooni leidmisel vali hüpikaknas **Paigalda**. Varasemas rakenduse versioonis kasuta selle asemel nuppu **Laadi alla ja uuenda**.
 3. Kui küsitakse paigaldusluba, vali **Ava seaded** ning luba tundmatute rakenduste paigaldamine **Spordivaatele**.
 4. Tule tagasi ja vali vajadusel **Paigalda uuendus**. Kinnita Androidi vaates **Paigalda / Install**.
 5. Kui paigaldus on lõppenud, ava Spordivaade uuesti.
@@ -276,7 +286,7 @@ See luba on eraldi brauseri, failihalduri või Downloaderi loast, sest nüüd av
 | Sisselogimisvaade ei avane lõpuni | Kontrolli internetti ning vali konto vaates **Proovi uuesti**, kui see on saadaval. Kui näed Delfi vormi, lõpeta seal küsitud küpsiste või konto kinnitused. |
 | Tasuline video ei avane | Kontrolli, kas oled **selles seadmes** Delfi kontoga sisse logitud ja tellimus sisaldab valitud ülekande vaatamisõigust. Kui sama video ei tööta ka Delfi enda lehel, kontrolli teenuse või tellimuse olukorda. |
 | Mäng on kavas, kuid link puudub | Vajuta **Värskenda / ↻**. Tulevase ülekande link ei pruugi veel olla avaldatud. Kui mäng juba käib ja Delfi lehel on link olemas, lisa abipalvesse mängu nimi, aeg ja Delfi lehe aadress. |
-| Android TV loend ei lae või jääb laadima | Proovi **↻**, seejärel sule ja ava rakendus uuesti. Vaata **Seaded → Delfi loendi diagnostika** infot ning lisa see abipalvesse. Ära kustuta esimese sammuna kontoandmeid. |
+| Android TV loend ei lae või jääb laadima | Proovi **↻ Värskenda**, seejärel sule ja ava rakendus uuesti. Vaata **Seaded → Delfi loendi diagnostika** infot ning lisa see abipalvesse. Ära kustuta esimese sammuna kontoandmeid. |
 | Uuenduste kontroll ebaõnnestub | Kontrolli internetti ja proovi **Kontrolli uuesti**. Vajadusel kasuta selle juhendi allalaadimislinki ja uuenda käsitsi olemasoleva peale. Kontrolli tõrge ei kinnita, et versioon on uusim. |
 
 Kui paigaldamine jääb turvahoiatuse tõttu pooleli, pane kirja hoiatuse täpne tekst ja kontrolli, et fail pärineb selle hoidla väljalaskest. Küsi nõu konkreetse teate põhjal.
