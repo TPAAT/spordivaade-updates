@@ -1,6 +1,6 @@
 # Spordivaate esmane paigaldamine
 
-Juhend Windows 10 ja Windows 11 arvutile, Androidi telefonile ja tahvlile ning Android TV / Google TV seadmele. Näited lähtuvad Windowsi versioonist **1.18.1** ja Androidi versioonist **0.18**. Allolevad allalaadimislingid viivad alati uusima avaldatud väljalaske failideni.
+Juhend Windows 10 ja Windows 11 arvutile, Androidi telefonile ja tahvlile ning Android TV / Google TV seadmele. Näited lähtuvad Windowsi versioonist **1.18.1** ja Androidi versioonist **0.19**. Allolevad allalaadimislingid viivad alati uusima avaldatud väljalaske failideni.
 
 ## Sisukord
 
@@ -170,6 +170,8 @@ Vali loendist **Downloader**. Seadme keelest olenevalt on pealkirjad **Special a
 2. Edaspidi ava TV **Rakendused / Apps** loend ja vali **Spordivaade**. Soovi korral lisa see TV avalehe lemmikutesse; toiming sõltub TV avalehe versioonist.
 3. Liigu puldi nooltega, vali **OK**-ga ja naase **Tagasi**-nupuga.
 4. Jätka osaga [Delfi sisselogimine](#esimene-kasutus).
+
+TV-s asub **Uuendused** päises Delfi konto kõrval ja **↻** värskendusnupp spordiala filtri kõrval. Kõigi leitud otseülekannete nägemiseks vali **Kava** ja spordialaks **Kõik**.
 
 Pärast esmast paigaldamist võib Downloaderi paigaldusloa välja lülitada. Kui edaspidi uuendad Spordivaate seest, küsitev paigaldusluba tuleb anda **Spordivaatele**, mitte Downloaderile.
 
