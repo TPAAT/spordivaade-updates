@@ -1,6 +1,6 @@
 # Spordivaate esmane paigaldamine
 
-Juhend Windows 10 ja Windows 11 arvutile, Androidi telefonile ja tahvlile ning Android TV / Google TV seadmele. Näited lähtuvad Windowsi versioonist **1.19** ja Androidi versioonist **0.20**. Allolevad allalaadimislingid viivad alati uusima avaldatud väljalaske failideni.
+Juhend Windows 10 ja Windows 11 arvutile, Androidi telefonile ja tahvlile ning Android TV / Google TV seadmele. Näited lähtuvad Windowsi versioonist **1.20** ja Androidi versioonist **0.21**. Allolevad allalaadimislingid viivad alati uusima avaldatud väljalaske failideni.
 
 ## Sisukord
 
@@ -219,8 +219,12 @@ See jaotis on nii Windowsis kui ka Android TV-s, telefonis ja tahvlis. Varasem *
 1. Ava **Podcast**. Rakendus laeb episoodide loendi alles selle jaotise avamisel, et TV avalehe laadimine ei pikeneks.
 2. Filtrist **Saade** vali **Kõik**, **Mehed ei nuta**, **Pihtas põhjas**, **Pall ei valeta** või **Kuues mees**.
 3. Kaardil näed sarja nime, allikat, episoodi pealkirja ja ilmumiskuupäeva. **Ilmunud** tähistab episoodi avaldamise kuupäeva.
-4. Vali episoodi kaart. Delfi TV ja Delfi Tasku episood avatakse rakenduse pleieris. **Kuues mees** avaneb ametlikus YouTube'i rakenduses või seadme brauseris; selle taasesitust juhitakse YouTube'is. TV-s peab YouTube või sobiv brauser olema paigaldatud.
+4. Vali episoodi kaart. Delfi TV ja Delfi Tasku episood avatakse rakenduse pleieris. **Kuues mees** avaneb Spordivaate enda videovaates YouTube'i ametlikus pleieris. Eraldi YouTube'i rakendust või brauserit pole vaja avada. Vaates on **Tagasi**, **−10 s**, **Esita / Paus**, **+10 s** ja **Täisekraan**. Video käivitub võimalusel automaatselt heliga; kui automaatne käivitumine on piiratud, vajuta **Esita**.
 5. Uute episoodide otsimiseks vali selles jaotises **Värskenda / ↻**. Kui mõni allikas ajutiselt ei vasta, jäävad varem salvestatud episoodid alles.
+
+Alates Windowsi **1.20** ja Androidi **0.21** versioonist on „Kuues mees” jaoks kaks veebiallikat ja rakendusega kaasas 10 kontrollitud episoodi varuloend. Lingid on seetõttu nähtavad ka esmasel avamisel, kui episoodivoog ajutiselt ei vasta. Video vaatamiseks on internetti endiselt vaja. Võrguvea teates nimetatakse tõrkuv allikas; vali **Värskenda / ↻**, et proovida uusi episoode uuesti otsida.
+
+YouTube'i enda juhtnupud, reklaamid ja vaatamispiirangud säilivad. Kui video omanik sisseehitatud esitamist ei luba, näidatakse pleieris vastavat teadet. Delfi taasesituse erinupud (kaadrisamm, tagurpidi aegluup ja A–B kordus) YouTube'i videovaates ei rakendu. **Tagasi** viib samasse Podcasti loendisse.
 
 Allikad: [Mehed ei nuta – Delfi TV](https://tv.delfi.ee/kategooria/79264738/mehed-ei-nuta), [Pihtas põhjas – Delfi TV](https://tv.delfi.ee/kategooria/92533391/pihtas-pohjas), [Pall ei valeta – Delfi Tasku](https://tasku.delfi.ee/podcast/e6b5f510-1866-430b-a945-5b4d785728c7), [Kuues mees – Epicbet Eesti YouTube'i esitusloend](https://www.youtube.com/playlist?list=PLPK4W30z_L1c).
 
